@@ -1,10 +1,13 @@
 Welcome to the Tutorials wiki!
+
 手绘作图：
 ![](https://github.com/paintwork/Tutorials/blob/master/IMG_2395.JPG)
 
 手绘画图：
 ![](https://github.com/paintwork/Tutorials/blob/master/IMG_2341.JPG)
+收藏颜色板：
 ![](https://github.com/paintwork/Tutorials/blob/master/IMG_2353.JPG)
+图层列表：
 ![](https://github.com/paintwork/Tutorials/blob/master/IMG_2260.JPG)
 
 对称工具：
